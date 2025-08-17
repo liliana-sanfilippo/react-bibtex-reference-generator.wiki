@@ -188,7 +188,7 @@ export default function App() {
            <Citations bibtexSources={bibtexA} style="vancouver"/>
 
            <h3>Other References</h3>
-           <Citations bibtexSources={bibtexB} style="vancouver" start="6"/>
+           <Citations bibtexSources={bibtexB} style="vancouver" start={6}/>
         </div>
     )
 }
