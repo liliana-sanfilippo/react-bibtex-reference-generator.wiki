@@ -193,3 +193,15 @@ export default function App() {
     )
 }
 ```
+
+## Importing bibtex from a src folder
+
+TODO
+
+# Using citation styles
+
+TODO
+
+
+
+
