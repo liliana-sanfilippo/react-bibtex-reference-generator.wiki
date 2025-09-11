@@ -1,3 +1,7 @@
+# Citation order
+
+The citations will be listed in the order they are imported in! that is the order they are in the file in.
+
 # Importing bibtex
 
 ## Importing bibtex from the public folder
