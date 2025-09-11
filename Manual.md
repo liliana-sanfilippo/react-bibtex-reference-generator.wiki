@@ -196,7 +196,39 @@ export default function App() {
 
 ## Importing bibtex from a src folder
 
-TODO
+In this example the folder structure is that the bib and the app / page are in the same folder. If you have a different structure you need to adjust the paths, of course. 
+
+We have an example file `examplebib.ts`with bibtex: 
+
+```typescript
+export const bibts =
+    `@article{koirala_conserved_2019,
+title = {A conserved {RNA} structural motif for organizing topology within picornaviral internal ribosome entry sites},
+volume = {10},
+url = {https://www.nature.com/articles/s41467-019-11585-z},
+doi = {10.1038/s41467-019-11585-z},
+number = {1},
+journal = {Nature Communications},
+author = {Koirala, Deepak and Shao, Yaming and Koldobskaya, Yelena and Fuller, James R. and Watkins, Andrew M. and Shelke, Sandip A. and Pilipenko, Evgeny V. and Das,Rhiju and Rice, Phoebe A. and Piccirilli, Joseph A.},
+month = {aug},
+year = {2019},
+pages = {3629},
+}
+`
+```
+
+Import the ts file with your bibtex into your app:
+
+```typescript
+import {bibts} from "./examplebib";
+```
+
+use with Citation component (be mindful of the additional square brackets!):
+
+```typescript
+ <Citations bibtexSources={[bibts]} style="vancouver"/>
+```
+
 
 # Using citation styles
 
