@@ -236,6 +236,8 @@ use with Citation component (be mindful of the additional square brackets!):
 
 # Using citation styles
 
+Info: Currently only AMA is available for every bib type. 
+
 TODO
 
 
