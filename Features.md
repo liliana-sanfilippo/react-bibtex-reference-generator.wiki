@@ -8,14 +8,14 @@
 |NLM|:white_check_mark:|:x:|:x:|:x:|:x:|:x:|:x:|:x:|:x:|:x:|:x:|:x:|:x:|:x:|:x:|:x:|:x:|
 |Vancouver|:white_check_mark:|:white_check_mark:|:x:|:x:|:x:|:x:|:x:|:x:|:x:|:x:|:x:|:x:|:x:|:x:|:x:|:x:|:x:|
 
-Currently only AMA is available for every bib type. 
-
-TODO 
-
 # DOI
 
-TODO
+DOIs are made into full doi links, if they are not already. 
+
+```
+doi  = "https://doi.org/" + doi;
+```
 
 # Author names 
 
-TODO
+The [author name parser](https://github.com/liliana-sanfilippo/author-name-parser) is used and names are formatted depending on the citation style. 
