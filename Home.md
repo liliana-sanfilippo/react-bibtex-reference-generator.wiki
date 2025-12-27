@@ -1,5 +1,5 @@
 # Welcome to the react-bibtex-reference-generator wiki!
 
-## [Features](url)
+## [Features](https://github.com/liliana-sanfilippo/react-bibtex-reference-generator/wiki/Features)
 
-## [Manual](url)
+## [Manual](https://github.com/liliana-sanfilippo/react-bibtex-reference-generator/wiki/Manual)
